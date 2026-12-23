@@ -20,3 +20,8 @@ Aurora is a 24 V white LED strip driver used in my living room.
 
 - **Power supply hardware bug:** the AMS1117-5.0 LDO cannot tolerate 24 V input and should be replaced with a suitable alternative. An optional miniature 5 V buck converter can be soldered on the board instead.
 - **Firmware/PWM:** the firmware uses a poorly chosen PWM frequency of 19.5 kHz, which may interfere with 38 kHz IR remote modulation.
+
+## Photos
+
+![Aurora](photos/PXL_20260702_165133420.MP.webp)
+![Aurora](photos/PXL_20260702_165148073.MP.webp)
